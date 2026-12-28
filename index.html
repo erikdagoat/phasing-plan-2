@@ -50,7 +50,7 @@ button:disabled { opacity: .6; cursor: progress; }
 </form>
 <script>
 (() => {   // keep the loader's names private: the player is written into this same page and reuses some
-const SALT = "MiICi8lbXZbVdg+k5rr27A==", ROUNDS = 600000;
+const SALT = "Q7989V5K0XCEnjNNqFko3Q==", ROUNDS = 600000;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 const msg = document.getElementById("msg"), go = document.getElementById("go"), pw = document.getElementById("pw");
 let KEY = null, MENU = null;
